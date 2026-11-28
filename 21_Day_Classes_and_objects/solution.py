@@ -66,4 +66,40 @@ class Statistics:
 ages = [31, 26, 34, 37, 27, 26, 32, 32, 26, 27, 27, 24, 32, 33, 27, 25, 26, 38, 37, 31, 34, 24, 33, 29, 26]
 
 data = Statistics(ages)
-data.describe()
+# data.describe()
+
+
+class PersonAccount:
+    def __init__(self, firstname, lastname):
+        self.firstname = firstname
+        self.lastname = lastname
+        self.incomes = []
+        self.expenses = []
+
+    def total_income(self):
+        return sum([i["val"] for i in self.incomes])
+
+    def total_expenses(self):
+        return sum([i["val"] for i in self.expenses])
+
+    def account_balance(self):
+        return self.total_income() - self.total_expenses()
+
+    def account_info(self):
+        print(f"Account Name: {self.firstname} {self.lastname}")
+        print(f"Total Income: $({self.total_income()})")
+        print(f"Total Expenses: $(-{self.total_expenses()})")
+        print(f"Account Balance: ${self.account_balance()}")
+
+    def add_income(self, name, amount):
+        self.incomes.append({"name": name, "val": amount})
+        print("New income added to account")
+
+    def add_expense(self, name, amount):
+        self.expenses.append({"name": name, "val": amount})
+        print("New expense added to account")
+
+person = PersonAccount('Marques', 'Robinson') 
+person.add_income('job', 5000)
+person.add_expense('rent', 2000)
+person.account_info()
