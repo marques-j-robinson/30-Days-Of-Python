@@ -1,0 +1,1 @@
+# urls from this example project are no longer available responding with 404 and 500 status codes
