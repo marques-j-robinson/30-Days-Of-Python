@@ -28,3 +28,5 @@ for section in main.find_all(class_="stat-section"):
 
 with open('./bu_facts.json', 'w', encoding="utf-8") as f:
     json.dump(data, f, indent=4)
+
+# (https://archive.ics.uci.edu/ml/datasets.php) no longer active site
