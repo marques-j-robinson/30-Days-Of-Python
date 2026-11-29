@@ -26,7 +26,9 @@ for section in main.find_all(class_="stat-section"):
         obj[label] = figure
     data.append(obj)
 
-with open('./bu_facts.json', 'w', encoding="utf-8") as f:
-    json.dump(data, f, indent=4)
+# with open('./bu_facts.json', 'w', encoding="utf-8") as f:
+#     json.dump(data, f, indent=4)
 
 # (https://archive.ics.uci.edu/ml/datasets.php) no longer active site
+
+# ()'https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States') requires using user agents to scrape. I'm not yet comforable with that yet so may come back and tackle this task when I gain more experience
